@@ -9,3 +9,4 @@ h1{font-size:30px;line-height:1.2;margin:0 0 8px}h2{font-size:20px;margin:32px 0
 p,li{color:var(--fg)}.muted{color:var(--muted)}a{color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:18px 0}
 footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--muted)}
+.yt{display:inline-block;background:#ff0000;color:#fff;font-weight:600;font-size:14px;padding:3px 10px;border-radius:6px}
